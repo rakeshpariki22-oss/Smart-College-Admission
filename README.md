@@ -1,1 +1,1 @@
-# Nutrition-AI
+# smart college admission
